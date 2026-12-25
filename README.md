@@ -1,3 +1,65 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# IC-Light Relighting App: Change the Light in Any Photo With AI
+
+**IC-Light relights a photo from a text prompt or a new background image. This copy adds a longer quick prompt list, random seeds and automatic saving.**
+
+<a href="https://www.patreon.com/posts/119566071"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="IC-Light Relight Images Gradio App: 1-Click Windows, Cloud &amp; Kaggle"></a>
+<a href="https://furkangozukara.com/apps/ic-light-relight-images-gradio-app-1-click-windows-cloud-kaggle/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[IC-Light Relight Images Gradio App: 1-Click Windows, Cloud & Kaggle](https://www.patreon.com/posts/119566071)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [lllyasviel/IC-Light](https://github.com/lllyasviel/IC-Light)
+
+IC-Light, made by lllyasviel, changes the illumination of a picture. One model follows a text prompt such as "sunshine from window", and the other matches the light of a background image that you choose.
+
+SECourses extended both Gradio demos. `gradio_demo.py` relights with a prompt and `gradio_demo_bg.py` works with your own background. Each result is saved in the `outputs` folder, and a button opens that folder. The Patreon installer uses this repository on Windows, RunPod and Massed Compute, and a notebook covers a free Kaggle account.
+
+## 📖 Guides on furkangozukara.com
+
+- [IC-Light Relight Images Gradio App: 1-Click Windows, Cloud & Kaggle](https://furkangozukara.com/apps/ic-light-relight-images-gradio-app-1-click-windows-cloud-kaggle/): IC-Light from lllyasviel relights your images in an advanced Gradio app, with a second launcher that lets you set your own background.
+- [Remove Background With AI Locally for Free: Photos and Video](https://furkangozukara.com/guides/remove-background-ai-locally-birefnet/): Free offline background removal with BiRefNet on your own GPU or CPU, tested on Windows: steps for photos, folders and video, which model, VRAM and speed.
+- [AI Image Editing Tutorials: Inpainting, Qwen Image Edit, FLUX Kontext & More](https://furkangozukara.com/playlists/ai-image-editing-tutorials-inpainting-qwen-image-edit-flux-kontext/): Edit photos with AI by typing what to change: inpainting and outpainting, Qwen Image Edit, FLUX Kontext, background removal, relighting and virtual try-on.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SECourses Cutout Studio V1: AI Background Remover & Motion Capture](https://www.patreon.com/posts/121679760)**: SECourses Cutout Studio V1.0 removes backgrounds from pictures and video and turns videos of people into FBX, BVH and Unreal Engine 5 motion capture. ([guide](https://furkangozukara.com/apps/secourses-cutout-studio-v1-ai-background-remover-motion-capture/))
+- **[Qwen Image Edit 2511 Tutorial: 12-Case Comparison With 2509](https://www.patreon.com/posts/146665250)**: Qwen Image Edit 2511 is a free, open source image editor that challenges Nano Banana Pro, with native 2560x2560 output in 12 steps, even on 6 GB GPUs. ([guide](https://furkangozukara.com/apps/qwen-image-edit-2511-tutorial-12-case-comparison-with-2509/))
+- **[IC-Light Image Relighting App Released: Windows, Cloud & Kaggle](https://www.patreon.com/posts/119566830)**: The famous IC-Light relights images in a Gradio app more advanced than the official repo, with 1-click installers for Windows, RunPod and Massed Compute. ([guide](https://furkangozukara.com/apps/ic-light-image-relighting-app-released-windows-cloud-kaggle/))
+
+## ❓ Questions and answers
+
+**Where can I get the IC-Light 1-click installer?**
+
+It is attached to the [IC-Light app post on Patreon](https://www.patreon.com/posts/119566071), with one start file for prompt relighting and one for background relighting.
+
+**Does IC-Light work on RTX 5000 series GPUs?**
+
+Yes. The Windows, RunPod and Massed Compute installers were updated in August 2025 for the RTX 5000 series and older cards.
+
+**Can IC-Light replace the background too?**
+
+Yes. Start the background version, upload the subject and the new background, and the light on the subject is adjusted to match it.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # IC-Light
 
 IC-Light is a project to manipulate the illumination of images.
